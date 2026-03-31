@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 53 - Masalah Variable var</title>
+</head>
+<body>
+    <h1>Masalah Variable <code>var</code></h1>
+    <p><code>var</code> punya function scope dan bisa di-redeclare, sehingga mudah menimbulkan bug.</p>
+    <p>Latihan ini fokus ke efek samping <code>var</code>: nilai ketimpa, tipe berubah, dan hoisting.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 54      -> pindah ke materi berikutnya
+cek 53         -> minta saya cek jawaban materi 53
+hint 53        -> petunjuk kecil untuk materi 53
+clue 53-TODO   -> petunjuk untuk TODO tertentu
+benarkan 53    -> minta versi perbaikan kode materi 53
+status 53      -> cek status lulus/belum
+ulang 53       -> saya jelaskan ulang materi 53
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Nilai awal warna: biru
+        // 2) Nilai dalam blok: merah
+        // 3) Nilai setelah blok: biru
+        // 4) Total peserta + 2: 5
+        // 5) Nama mentor: Kode-Sensei
+
+        let warna = "biru";
+        console.log("Nilai awal warna:", warna);
+
+        if (true) {
+            // TODO 1: perbaiki deklarasi agar perubahan warna di blok tidak menimpa variabel luar.
+            let warna = "merah";
+            console.log("Nilai dalam blok:", warna);
+        }
+
+        // TODO 2: pastikan output ini tetap "biru".
+        console.log("Nilai setelah blok:", warna);
+
+        let totalPeserta = 3;
+        // TODO 3: hilangkan masalah redeclare yang membuat operasi jadi gabung string.
+        totalPeserta = 3;
+        console.log("Total peserta + 2:", totalPeserta + 2);
+
+        function tampilMentor() {
+            // TODO 4: perbaiki agar tidak terkena hoisting undefined.
+            const mentor = "Kode-Sensei";
+            console.log("Nama mentor:", mentor);
+        }
+
+        tampilMentor();
+    </script>
+</body>
+</html>

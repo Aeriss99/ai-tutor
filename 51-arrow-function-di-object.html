@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 51 - Arrow Function di Object</title>
+</head>
+<body>
+    <h1>Arrow Function di Object</h1>
+    <p>Arrow function tidak punya <code>this</code> sendiri.</p>
+    <p>Untuk method object yang butuh <code>this</code>, biasanya pakai function biasa.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 52      -> pindah ke materi berikutnya
+cek 51         -> minta saya cek jawaban materi 51
+hint 51        -> petunjuk kecil untuk materi 51
+clue 51-TODO   -> petunjuk untuk TODO tertentu
+benarkan 51    -> minta versi perbaikan kode materi 51
+status 51      -> cek status lulus/belum
+ulang 51       -> saya jelaskan ulang materi 51
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Nama: Budi
+        // 2) Halo, saya Budi
+        // 3) Total method call: 1
+
+        let totalMethodCall = 0;
+
+        const user = {
+            nama: "Budi",
+
+            tampilNama: function() {
+                console.log("Nama:", this.nama);
+            },
+
+            // TODO 1: perbaiki method ini agar this mengarah ke object user.
+            sapa:function ()  {
+                totalMethodCall++;
+                console.log("Halo, saya " + this.nama);
+            }
+        };
+
+        user.tampilNama();
+
+        // TODO 2: panggil method sapa untuk menghasilkan output target kedua.
+        user.sapa();
+
+        // TODO 3: hilangkan jebakan agar total method call tetap 1.
+
+        console.log("Total method call:", totalMethodCall);
+    </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 47 - Arrow Function</title>
+</head>
+<body>
+    <h1>Arrow Function</h1>
+    <p>Arrow function adalah cara singkat menulis function dengan syntax <code>=&gt;</code>.</p>
+    <p>Cocok untuk function ringkas, terutama callback dan operasi sederhana.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 48      -> pindah ke materi berikutnya
+cek 47         -> minta saya cek jawaban materi 47
+hint 47        -> petunjuk kecil untuk materi 47
+clue 47-TODO   -> petunjuk untuk TODO tertentu
+benarkan 47    -> minta versi perbaikan kode materi 47
+status 47      -> cek status lulus/belum
+ulang 47       -> saya jelaskan ulang materi 47
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Halo, Budi!
+        // 2) 5 + 7 = 12
+        // 3) Total panggil: 1
+
+        let totalPanggil = 0;
+
+        // TODO 1: ubah ke arrow function dan terima parameter nama.
+        const sapa = (nama) => {
+            totalPanggil++;
+            console.log("Halo, " + nama + "!");
+        };
+
+        // TODO 2: ubah ke arrow function yang mengembalikan hasil penjumlahan.
+        const tambah = (a, b) => a + b;
+
+        // TODO 3: panggil sapa agar output pertama "Halo, Budi!".
+        sapa("Budi");
+
+        // TODO 4: lengkapi argumen agar hasilnya 12.
+        const hasilTambah = tambah(5, 7);
+
+        // TODO 5: hilangkan jebakan agar total tetap 1.
+
+        console.log("5 + 7 =", hasilTambah);
+        console.log("Total panggil:", totalPanggil);
+    </script>
+</body>
+</html>

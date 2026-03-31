@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 34 - With Statement</title>
+</head>
+<body>
+<h1>Struktur Kendali: With Statement</h1>
+<p><code>with</code> dipakai untuk mengakses properti object tanpa menulis nama object berulang.</p>
+<p>Catatan: fitur ini sekarang jarang dipakai di project modern, tapi penting dipahami untuk baca kode lama.</p>
+<hr>
+<h2>Shortcut Command (Kirim ke chat)</h2>
+<pre>
+lanjut 35      -> pindah ke materi berikutnya
+cek 34         -> minta saya cek jawaban materi 34 (kirim kodenya)
+hint 34        -> petunjuk kecil untuk materi 34
+clue 34-TODO   -> petunjuk untuk TODO tertentu
+benarkan 34    -> minta versi perbaikan kode materi 34
+status 34      -> cek status lulus/belum
+ulang 34       -> saya jelaskan ulang materi 34
+    </pre>
+
+<script>
+    // Tantangan level standar.
+    // Target output:
+    // 1) Nama lengkap: Lingga Nugraha
+    // 2) Kota: Jakarta
+    // 3) Umur: 17
+
+    let profil = {
+        firstName: "Lingga",
+        lastName: "Nugraha",
+        city: "Jakarta",
+        age: 17
+    };
+
+    // TODO 1: perbaiki agar nama lengkap benar.
+    // TODO 2: perbaiki agar kota yang tampil benar.
+    // TODO 3: perbaiki agar umur tampil 17.
+    with (profil) {
+        console.log("Nama lengkap:", firstName + " " + lastName);
+        console.log("Kota:", city);
+        console.log("Umur:", age);
+    }
+</script>
+</body>
+</html>

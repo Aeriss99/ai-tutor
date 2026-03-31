@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 30 - Break dan Continue</title>
+</head>
+<body>
+    <h1>Struktur Kendali: Break dan Continue</h1>
+    <p><code>break</code> dipakai untuk menghentikan loop lebih cepat.</p>
+    <p><code>continue</code> dipakai untuk melewati satu iterasi dan lanjut ke iterasi berikutnya.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 31      -> pindah ke materi berikutnya
+cek 30         -> minta saya cek jawaban materi 30 (kirim kodenya)
+hint 30        -> petunjuk kecil untuk materi 30
+clue 30-TODO   -> petunjuk untuk TODO tertentu
+benarkan 30    -> minta versi perbaikan kode materi 30
+status 30      -> cek status lulus/belum
+ulang 30       -> saya jelaskan ulang materi 30
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Angka: 1
+        // 2) Angka: 3
+        // 3) Stop di angka 4
+        // 4) Total tampil: 2
+
+        let totalTampil = 0;
+
+        // TODO 1: perbaiki continue agar angka 2 dilewati.
+        // TODO 2: perbaiki break agar loop berhenti saat i === 4.
+        for (let i = 1; i <= 5; i++) {
+            if (i === 2) {
+                continue;
+            }
+
+            if (i === 4) {
+                console.log("Stop di angka 4");
+                break;
+            }
+
+            console.log("Angka:", i);
+            totalTampil++;
+        }
+
+        // TODO 3: perbaiki agar total tampil sesuai target.
+        console.log("Total tampil:", totalTampil);
+    </script>
+</body>
+</html>

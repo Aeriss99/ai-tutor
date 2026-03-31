@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 42 - Anonymous Function</title>
+</head>
+<body>
+    <h1>Anonymous Function</h1>
+    <p>Anonymous function adalah function tanpa nama.</p>
+    <p>Biasanya dipakai saat function hanya dipakai sebentar, misalnya dikirim sebagai argumen.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 43      -> pindah ke materi berikutnya
+cek 42         -> minta saya cek jawaban materi 42
+hint 42        -> petunjuk kecil untuk materi 42
+clue 42-TODO   -> petunjuk untuk TODO tertentu
+benarkan 42    -> minta versi perbaikan kode materi 42
+status 42      -> cek status lulus/belum
+ulang 42       -> saya jelaskan ulang materi 42
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Halo, Budi!
+        // 2) Halo, Rina!
+        // 3) Total panggil: 2
+
+        let totalPanggil = 0;
+
+        function jalankanSapaan(nama, fnSapaan) {
+            totalPanggil++;
+            fnSapaan(nama);
+        }
+
+        // TODO 1: perbaiki anonymous function ini agar bisa menerima dan menampilkan nama.
+        let sapaanDefault = function(nama) {
+            console.log("Halo, " + nama + "!");
+        };
+
+        // TODO 2: pastikan output pertama menjadi "Halo, Budi!".
+        jalankanSapaan("Budi", sapaanDefault);
+
+        // TODO 3: panggil lagi dengan anonymous function langsung di argumen.
+        // Target output kedua harus "Halo, Rina!".
+        jalankanSapaan("Rina", function(nama) {
+            console.log("Halo, " + nama + "!");
+        });
+
+        // TODO 4: hilangkan jebakan agar total tetap 2.
+
+        console.log("Total panggil:", totalPanggil);
+    </script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 54 - Destructuring</title>
+</head>
+<body>
+<h1>Destructuring</h1>
+<p>Destructuring memudahkan pengambilan data dari object atau array ke variabel.</p>
+<p>Dengan destructuring, kode jadi lebih ringkas dan mudah dibaca.</p>
+<hr>
+<h2>Shortcut Command (Kirim ke chat)</h2>
+<pre>
+lanjut 55      -> pindah ke materi berikutnya
+cek 54         -> minta saya cek jawaban materi 54
+hint 54        -> petunjuk kecil untuk materi 54
+clue 54-TODO   -> petunjuk untuk TODO tertentu
+benarkan 54    -> minta versi perbaikan kode materi 54
+status 54      -> cek status lulus/belum
+ulang 54       -> saya jelaskan ulang materi 54
+    </pre>
+
+<script>
+    // Tantangan level standar.
+    // Target output:
+    // 1) Nama depan: Budi
+    // 2) Kota: Bandung
+    // 3) Hobi utama: Ngoding
+    // 4) Total nilai: 240
+    // 5) Nilai tertinggi: 90
+
+    const user = {
+        namaLengkap: "Budi Santoso",
+        alamat: {
+            kota: "Bandung",
+            kodePos: 40123
+        },
+        hobi: ["Ngoding", "Membaca", "Lari"]
+    };
+
+    // TODO 1: perbaiki nama properti hasil destructuring object.
+    const {namaLengkap, alamat, hobi} = user;
+
+    // TODO 2: ambil nama depan dari string nama lengkap.
+    const namaDepan = namaLengkap.split(" ")[0];
+
+    // TODO 3: perbaiki nested destructuring untuk ambil kota.
+    const {kota} = alamat;
+
+    // TODO 4: ambil hobi pertama dengan array destructuring.
+    const [hobiUtama] = hobi;
+
+    const nilai = [80, 70, 90];
+
+    // TODO 5: ambil tiga nilai dengan destructuring lalu hitung total.
+    const [nilai1, nilai2, nilai3] = nilai;
+    const totalNilai = nilai1 + nilai2 + nilai3;
+
+    const nilaiTertinggi = Math.max(...nilai);
+
+    console.log("Nama depan:", namaDepan);
+    console.log("Kota:", kota);
+    console.log("Hobi utama:", hobiUtama);
+    console.log("Total nilai:", totalNilai);
+    console.log("Nilai tertinggi:", nilaiTertinggi);
+</script>
+</body>
+</html>

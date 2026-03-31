@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 55 - Strict Mode</title>
+</head>
+<body>
+    <h1>Strict Mode</h1>
+    <p><code>"use strict"</code> membuat JavaScript lebih ketat agar bug cepat terlihat.</p>
+    <p>Mode ini membantu mencegah variabel global tidak sengaja dan pola kode berisiko.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 56      -> pindah ke materi berikutnya
+cek 55         -> minta saya cek jawaban materi 55
+hint 55        -> petunjuk kecil untuk materi 55
+clue 55-TODO   -> petunjuk untuk TODO tertentu
+benarkan 55    -> minta versi perbaikan kode materi 55
+status 55      -> cek status lulus/belum
+ulang 55       -> saya jelaskan ulang materi 55
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Halo, Budi
+        // 2) Total tugas: 3
+        // 3) Mode ketat aktif
+
+        let statusMode = "Mode longgar";
+
+        function cekStrictMode() {
+            // TODO 1: aktifkan strict mode di function ini.
+            "use strict";
+            return this === undefined;
+        }
+
+        if (cekStrictMode()) {
+            statusMode = "Mode ketat aktif";
+        }
+
+        function sapa(nama) {
+            "use strict";
+            // TODO 2: deklarasikan variabel ini supaya tidak bocor ke global.
+            const pesan = "Halo, " + nama;
+            return pesan;
+        }
+
+        const daftarTugas = ["HTML", "CSS"];
+
+        function hitungTotalTugas() {
+            "use strict";
+            // TODO 3: deklarasikan variabel total dengan benar.
+            const total = daftarTugas.length + 1;
+            return total;
+        }
+
+        // TODO 4: hilangkan jebakan agar strict mode tetap aman.
+        // nilaiRahasia = 99;
+
+        console.log(sapa("Budi"));
+        console.log("Total tugas:", hitungTotalTugas());
+        console.log(statusMode);
+    </script>
+</body>
+</html>

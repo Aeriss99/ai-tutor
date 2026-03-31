@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 43 - Function dalam Function</title>
+</head>
+<body>
+    <h1>Function dalam Function</h1>
+    <p>Function bisa dibuat di dalam function lain (nested function).</p>
+    <p>Biasanya dipakai untuk logika kecil yang hanya dipakai di dalam function utama.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 44      -> pindah ke materi berikutnya
+cek 43         -> minta saya cek jawaban materi 43
+hint 43        -> petunjuk kecil untuk materi 43
+clue 43-TODO   -> petunjuk untuk TODO tertentu
+benarkan 43    -> minta versi perbaikan kode materi 43
+status 43      -> cek status lulus/belum
+ulang 43       -> saya jelaskan ulang materi 43
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Login: BUDI
+        // 2) Login: RINA
+        // 3) Total proses: 2
+
+        let totalProses = 0;
+
+        function prosesLogin(username) {
+            totalProses++;
+
+            // TODO 1: perbaiki nested function agar menerima parameter nama.
+            function formatNama(nama) {
+                // TODO 2: hasilnya harus huruf BESAR.
+                return nama.toUpperCase();
+            }
+
+            // TODO 3: pastikan nilai hasil didapat dari nested function.
+            const hasil = formatNama(username);
+
+            // TODO 4: perbaiki format output jadi "Login: <NAMA>"
+            console.log("Login:", hasil);
+        }
+
+        // TODO 5: panggilan ini harus menghasilkan target output 1 dan 2.
+        prosesLogin("budi");
+        prosesLogin("rina");
+
+        // TODO 6: hilangkan jebakan agar total tetap 2.
+
+        console.log("Total proses:", totalProses);
+    </script>
+</body>
+</html>

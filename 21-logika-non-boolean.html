@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 21 - Operator Logika di Non Boolean</title>
+</head>
+<body>
+    <h1>Operator & Logika: Operator Logika di Non Boolean</h1>
+    <p>Di JavaScript, <code>&&</code> dan <code>||</code> tidak selalu menghasilkan boolean.</p>
+    <p>Mereka bisa mengembalikan nilai asli (operand), bukan hanya <code>true</code> / <code>false</code>.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 22      -> pindah ke materi berikutnya
+cek 21         -> minta saya cek jawaban materi 21 (kirim kodenya)
+hint 21        -> petunjuk kecil untuk materi 21
+clue 21-TODO   -> petunjuk untuk TODO tertentu
+benarkan 21    -> minta versi perbaikan kode materi 21
+status 21      -> cek status lulus/belum
+ulang 21       -> saya jelaskan ulang materi 21
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Pesan stok: Ada stok
+        // 2) Nama tampil: Guest
+        // 3) Akses API: Aktif
+
+        let stok = 5;
+        let namaInput = "";
+        let token = "abc123";
+
+        // TODO 1: ubah operator agar output "Ada stok" (bukan 5).
+        console.log("Pesan stok:", stok && "Ada stok");
+
+        // TODO 2: ubah operator agar output "Guest" saat namaInput kosong.
+        console.log("Nama tampil:", namaInput || "Guest");
+
+        // TODO 3: ubah operator agar output "Aktif" saat token ada.
+        console.log("Akses API:", token && "Aktif");
+    </script>
+</body>
+</html>

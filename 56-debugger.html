@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 56 - Debugger</title>
+</head>
+<body>
+    <h1>Debugger</h1>
+    <p><code>debugger;</code> dipakai untuk menghentikan eksekusi sementara saat DevTools terbuka.</p>
+    <p>Dengan ini, kamu bisa cek nilai variabel per langkah dan melacak bug lebih cepat.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+cek 56         -> minta saya cek jawaban materi 56
+status 56      -> cek status lulus/belum
+ulang 56       -> saya jelaskan ulang materi 56
+lanjut project -> lanjut ke project baru
+    </pre>
+
+    <script>
+        // Jawaban langsung (versi final).
+        // Target output:
+        // 1) Subtotal: 350000
+        // 2) Diskon: 50000
+        // 3) Total bayar: 300000
+        // 4) Status: Lunas
+
+        const keranjang = [
+            { nama: "Laptop Sleeve", harga: 150000, qty: 1 },
+            { nama: "Mouse", harga: 100000, qty: 2 }
+        ];
+
+        let subtotal = 0;
+
+        for (const item of keranjang) {
+            const itemTotal = item.harga * item.qty;
+            subtotal += itemTotal;
+            debugger;
+        }
+
+        const diskon = subtotal >= 300000 ? 50000 : 0;
+        const totalBayar = subtotal - diskon;
+        const status = totalBayar > 0 ? "Lunas" : "Gratis";
+
+        console.log("Subtotal:", subtotal);
+        console.log("Diskon:", diskon);
+        console.log("Total bayar:", totalBayar);
+        console.log("Status:", status);
+    </script>
+</body>
+</html>

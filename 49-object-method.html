@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 49 - Object Method</title>
+</head>
+<body>
+    <h1>Object Method</h1>
+    <p>Object method adalah function yang disimpan sebagai properti di object.</p>
+    <p>Method dipakai untuk aksi yang terkait langsung dengan data object tersebut.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 50      -> pindah ke materi berikutnya
+cek 49         -> minta saya cek jawaban materi 49
+hint 49        -> petunjuk kecil untuk materi 49
+clue 49-TODO   -> petunjuk untuk TODO tertentu
+benarkan 49    -> minta versi perbaikan kode materi 49
+status 49      -> cek status lulus/belum
+ulang 49       -> saya jelaskan ulang materi 49
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Produk: Laptop
+        // 2) Harga: 12000000
+        // 3) Diskon 10%: 10800000
+        // 4) Total method call: 2
+
+        let totalMethodCall = 0;
+
+        const produk = {
+            nama: "Laptop",
+            harga: 12000000,
+
+            // TODO 1: perbaiki method tampilInfo agar ambil properti yang tepat.
+            tampilInfo: function() {
+                totalMethodCall++;
+                console.log("Produk:", this.nama);
+                console.log("Harga:", this.harga);
+            },
+
+            // TODO 2: perbaiki rumus diskon (harus mengurangi harga).
+            hitungDiskon: function(persen) {
+                totalMethodCall++;
+                const hargaDiskon = this.harga - (this.harga * persen / 100);
+                return hargaDiskon;
+            }
+        };
+
+        // TODO 3: panggil method tampilInfo dari object produk.
+        produk.tampilInfo();
+
+        // TODO 4: hitung diskon 10% agar hasilnya 10800000.
+        const hargaSetelahDiskon = produk.hitungDiskon(10);
+
+        // TODO 5: hilangkan jebakan agar total method call tetap 2.
+
+        console.log("Diskon 10%:", hargaSetelahDiskon);
+        console.log("Total method call:", totalMethodCall);
+    </script>
+</body>
+</html>

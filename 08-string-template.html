@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 08 - String Template</title>
+</head>
+<body>
+    <h1>Dasar JavaScript: String Template</h1>
+    <p><strong>String template</strong> memudahkan gabung teks + variable dengan backtick <code>`</code>.</p>
+    <p>Untuk menyisipkan variable pakai format <code>${...}</code>.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 09      -> pindah ke materi berikutnya
+cek 08         -> minta saya cek jawaban materi 08 (kirim kodenya)
+hint 08        -> petunjuk kecil untuk materi 08
+clue 08-TODO   -> petunjuk untuk TODO tertentu
+benarkan 08    -> minta versi perbaikan kode materi 08
+status 08      -> cek status lulus/belum
+ulang 08       -> saya jelaskan ulang materi 08
+    </pre>
+
+    <script>
+        // Tantangan: perbaiki kode supaya output sesuai target.
+        // Target output:
+        // 1) Halo, Lingga!
+        // 2) Umur kamu 17 tahun.
+        // 3) Nilai akhir: 95
+
+        let nama = "Lingga";
+        let umur = 17;
+        let nilai = 95;
+
+        // TODO 1: ubah jadi string template dengan backtick.
+        console.log(`Halo, ${nama}!`);
+
+        // TODO 2: ubah jadi string template yang benar.
+        console.log(`Umur kamu ${umur} tahun.`);
+
+        // TODO 3: tampilkan nilai dengan format "Nilai akhir: 95".
+        // Gunakan string template, bukan +.
+        console.log(`Nilai akhir: ${nilai}`);
+    </script>
+</body>
+</html>

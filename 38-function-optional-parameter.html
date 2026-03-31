@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 38 - Function Optional Parameter</title>
+</head>
+<body>
+    <h1>Function Optional Parameter</h1>
+    <p>Parameter opsional berarti argumen boleh tidak dikirim saat function dipanggil.</p>
+    <p>Kalau argumen tidak dikirim, nilainya biasanya <code>undefined</code>.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 39      -> pindah ke materi berikutnya
+cek 38         -> minta saya cek jawaban materi 38
+hint 38        -> petunjuk kecil untuk materi 38
+clue 38-TODO   -> petunjuk untuk TODO tertentu
+benarkan 38    -> minta versi perbaikan kode materi 38
+status 38      -> cek status lulus/belum
+ulang 38       -> saya jelaskan ulang materi 38
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) User: Budi | Role: Admin
+        // 2) User: Rina | Role: (kosong)
+        // 3) Total user diproses: 2
+
+        let totalUser = 0;
+
+        function tampilUser(nama, role) {
+            totalUser++;
+
+            // TODO 1: perbaiki kondisi optional parameter.
+            if (role !== undefined) {
+                // TODO 2: perbaiki output saat role ada.
+                console.log("User: " + nama + " | Role: " + role);
+            } else {
+                // TODO 3: perbaiki output saat role tidak dikirim.
+                console.log("User: " + nama + " | Role: (kosong)");
+            }
+        }
+
+        // TODO 4: panggilan pertama harus menghasilkan "User: Budi | Role: Admin".
+        tampilUser("Budi", "Admin");
+        // TODO 5: panggilan kedua harus menghasilkan "User: Rina | Role: (kosong)".
+        tampilUser("Rina");
+
+        // TODO 6: hilangkan jebakan agar total tetap 2.
+
+        console.log("Total user diproses:", totalUser);
+    </script>
+</body>
+</html>

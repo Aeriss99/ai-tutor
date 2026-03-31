@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 32 - For In</title>
+</head>
+<body>
+    <h1>Struktur Kendali: For In</h1>
+    <p><code>for...in</code> dipakai untuk mengulang key/properti dari object.</p>
+    <p>Pada array, <code>for...in</code> mengembalikan index.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 33      -> pindah ke materi berikutnya
+cek 32         -> minta saya cek jawaban materi 32 (kirim kodenya)
+hint 32        -> petunjuk kecil untuk materi 32
+clue 32-TODO   -> petunjuk untuk TODO tertentu
+benarkan 32    -> minta versi perbaikan kode materi 32
+status 32      -> cek status lulus/belum
+ulang 32       -> saya jelaskan ulang materi 32
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Key: nama -> Lingga
+        // 2) Key: umur -> 17
+        // 3) Index ke-0: JS
+        // 4) Index ke-1: HTML
+        // 5) Total key user: 2
+
+        let user = {
+            nama: "Lingga",
+            umur: 17
+        };
+
+        let totalKey = 0;
+
+        // TODO 1: perbaiki akses value object saat pakai key dari for...in.
+        for (const key in user) {
+            console.log("Key:", key, "->", user[key]);
+            totalKey++;
+        }
+
+        let materi = ["JS", "HTML"];
+
+        // TODO 2: tampilkan langsung index 0 dan index 1.
+        console.log("Index ke-0:", materi[0]);
+        console.log("Index ke-1:", materi[1]);
+
+        // TODO 3: perbaiki total key user agar sesuai target.
+        console.log("Total key user:", totalKey);
+    </script>
+</body>
+</html>

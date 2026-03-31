@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 16 - Operator in</title>
+</head>
+<body>
+    <h1>Operator & Logika: Operator in</h1>
+    <p>Operator <code>in</code> dipakai untuk mengecek apakah sebuah properti/index ada di object atau array.</p>
+    <p>Hasilnya boolean: <code>true</code> atau <code>false</code>.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 17      -> pindah ke materi berikutnya
+cek 16         -> minta saya cek jawaban materi 16 (kirim kodenya)
+hint 16        -> petunjuk kecil untuk materi 16
+clue 16-TODO   -> petunjuk untuk TODO tertentu
+benarkan 16    -> minta versi perbaikan kode materi 16
+status 16      -> cek status lulus/belum
+ulang 16       -> saya jelaskan ulang materi 16
+    </pre>
+
+    <script>
+        // Tantangan: perbaiki kode supaya output sesuai target.
+        // Target output:
+        // 1) "nama" in user: true
+        // 2) "alamat" in user: false
+        // 3) 0 in daftarHobi: true
+        // 4) 3 in daftarHobi: false
+
+        let user = {
+            nama: "Lingga",
+            umur: 17
+        };
+
+        let daftarHobi = ["coding", "gaming", "musik"];
+
+        // TODO 1: ubah key agar hasil true.
+        console.log('"nama" in user:', "nama" in user);
+
+        // TODO 2: ubah key agar hasil false.
+        console.log('"alamat" in user:', "alamat" in user);
+
+        // TODO 3: ubah index agar hasil true.
+        console.log("0 in daftarHobi:", 0 in daftarHobi);
+
+        // TODO 4: ubah index agar hasil false.
+        console.log("3 in daftarHobi:", 3 in daftarHobi);
+    </script>
+</body>
+</html>

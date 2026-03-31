@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 31 - Label</title>
+</head>
+<body>
+    <h1>Struktur Kendali: Label</h1>
+    <p><code>label</code> dipakai untuk memberi nama loop, agar <code>break</code> atau <code>continue</code> bisa mengarah ke loop tertentu.</p>
+    <p>Biasanya dipakai saat ada nested loop (loop di dalam loop).</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 32      -> pindah ke materi berikutnya
+cek 31         -> minta saya cek jawaban materi 31 (kirim kodenya)
+hint 31        -> petunjuk kecil untuk materi 31
+clue 31-TODO   -> petunjuk untuk TODO tertentu
+benarkan 31    -> minta versi perbaikan kode materi 31
+status 31      -> cek status lulus/belum
+ulang 31       -> saya jelaskan ulang materi 31
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Data: 1-1
+        // 2) Data: 1-2
+        // 3) Data: 2-1
+        // 4) Stop di 2-2
+        // 5) Total data tampil: 3
+
+        let totalData = 0;
+
+        // TODO 1: gunakan label dengan benar agar break berhenti dari loop luar.
+        loopLuar:
+        for (let i = 1; i <= 3; i++) {
+            for (let j = 1; j <= 3; j++) {
+                if (i === 2 && j === 2) {
+                    console.log("Stop di 2-2");
+                    break loopLuar;
+                }
+
+                console.log("Data:", i + "-" + j);
+                totalData++;
+            }
+        }
+
+        // TODO 2: pastikan total data sesuai target.
+        console.log("Total data tampil:", totalData);
+    </script>
+</body>
+</html>

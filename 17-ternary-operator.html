@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 17 - Ternary Operator</title>
+</head>
+<body>
+    <h1>Operator & Logika: Ternary Operator</h1>
+    <p>Ternary operator adalah versi singkat dari <code>if...else</code>.</p>
+    <p>Formatnya: <code>kondisi ? nilaiJikaTrue : nilaiJikaFalse</code>.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 18      -> pindah ke materi berikutnya
+cek 17         -> minta saya cek jawaban materi 17 (kirim kodenya)
+hint 17        -> petunjuk kecil untuk materi 17
+clue 17-TODO   -> petunjuk untuk TODO tertentu
+benarkan 17    -> minta versi perbaikan kode materi 17
+status 17      -> cek status lulus/belum
+ulang 17       -> saya jelaskan ulang materi 17
+    </pre>
+
+    <script>
+        // Tantangan: perbaiki kode supaya output sesuai target.
+        // Target output:
+        // 1) Status umur 20: Dewasa
+        // 2) Status umur 15: Remaja
+        // 3) Akses premium: Boleh
+        // 4) Akses guest: Tidak Boleh
+
+        let umur1 = 20;
+        let umur2 = 15;
+        let isPremium = true;
+        let isGuest = false;
+
+        // TODO 1: perbaiki kondisi ternary agar output "Dewasa".
+        let statusUmur1 = umur1 >= 17 ? "Dewasa" : "Remaja";
+        console.log("Status umur 20:", statusUmur1);
+
+        // TODO 2: perbaiki ternary agar output "Remaja".
+        let statusUmur2 = umur2 >= 17 ? "Dewasa" : "Remaja";
+        console.log("Status umur 15:", statusUmur2);
+
+        // TODO 3: perbaiki ternary agar output "Boleh".
+        let aksesPremium = isPremium ? "Boleh" : "Tidak Boleh";
+        console.log("Akses premium:", aksesPremium);
+
+        // TODO 4: perbaiki ternary agar output "Tidak Boleh".
+        let aksesGuest = isGuest ? "Boleh" : "Tidak Boleh";
+        console.log("Akses guest:", aksesGuest);
+    </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 29 - Do While Loop</title>
+</head>
+<body>
+    <h1>Struktur Kendali: Do While Loop</h1>
+    <p><code>do...while</code> mirip <code>while</code>, bedanya blok kode dijalankan dulu minimal sekali.</p>
+    <p>Setelah itu baru kondisi dicek.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 30      -> pindah ke materi berikutnya
+cek 29         -> minta saya cek jawaban materi 29 (kirim kodenya)
+hint 29        -> petunjuk kecil untuk materi 29
+clue 29-TODO   -> petunjuk untuk TODO tertentu
+benarkan 29    -> minta versi perbaikan kode materi 29
+status 29      -> cek status lulus/belum
+ulang 29       -> saya jelaskan ulang materi 29
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) DoWhile ke-1
+        // 2) DoWhile ke-2
+        // 3) DoWhile ke-3
+        // 4) Total do-while: 3
+
+        let i = 1;
+        let total = 0;
+
+        // TODO 1: perbaiki output agar mulai dari DoWhile ke-1.
+        do {
+            console.log("DoWhile ke-" + i);
+            total++;
+            i++;
+        // TODO 2: perbaiki kondisi agar berhenti di iterasi ke-3.
+        } while (i <= 3);
+
+        // TODO 3: perbaiki agar total iterasi tepat 3.
+        console.log("Total do-while:", total );
+    </script>
+</body>
+</html>

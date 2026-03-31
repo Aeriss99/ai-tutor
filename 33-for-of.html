@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 33 - For Of</title>
+</head>
+<body>
+    <h1>Struktur Kendali: For Of</h1>
+    <p><code>for...of</code> dipakai untuk mengulang langsung nilai dari iterable (misalnya array atau string).</p>
+    <p>Berbeda dari <code>for...in</code> yang mengulang key/index.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 34      -> pindah ke materi berikutnya
+cek 33         -> minta saya cek jawaban materi 33 (kirim kodenya)
+hint 33        -> petunjuk kecil untuk materi 33
+clue 33-TODO   -> petunjuk untuk TODO tertentu
+benarkan 33    -> minta versi perbaikan kode materi 33
+status 33      -> cek status lulus/belum
+ulang 33       -> saya jelaskan ulang materi 33
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Materi: JS
+        // 2) Materi: HTML
+        // 3) Materi: CSS
+        // 4) Huruf: A
+        // 5) Huruf: I
+
+        let daftarMateri = ["JS", "HTML", "CSS"];
+
+        // TODO 1: perbaiki loop agar menampilkan nilai item, bukan index.
+        for (const index of daftarMateri) {
+            console.log("Materi:", index);
+        }
+
+        let kata = "AI";
+
+        // TODO 2: perbaiki loop agar menampilkan huruf A lalu I.
+        for (const i of kata) {
+            console.log("Huruf:", i);
+        }
+    </script>
+</body>
+</html>

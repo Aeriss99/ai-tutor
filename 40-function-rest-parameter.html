@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 40 - Function Rest Parameter</title>
+</head>
+<body>
+    <h1>Function Rest Parameter</h1>
+    <p>Rest parameter dipakai untuk menerima banyak argumen dalam satu parameter.</p>
+    <p>Ditulis dengan tiga titik: <code>...angka</code>, lalu nilainya menjadi array.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 41      -> pindah ke materi berikutnya
+cek 40         -> minta saya cek jawaban materi 40
+hint 40        -> petunjuk kecil untuk materi 40
+clue 40-TODO   -> petunjuk untuk TODO tertentu
+benarkan 40    -> minta versi perbaikan kode materi 40
+status 40      -> cek status lulus/belum
+ulang 40       -> saya jelaskan ulang materi 40
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Total angka A: 15
+        // 2) Total angka B: 21
+        // 3) Jumlah pemanggilan: 2
+
+        let jumlahPanggilan = 0;
+
+        function hitungTotal(label, ...angka) {
+            jumlahPanggilan++;
+
+            // TODO 1: perbaiki rumus total agar menjumlah semua isi rest parameter.
+            let total = 0;
+            for (const nilai of angka) {
+                total += nilai;
+            }
+
+            console.log("Total " + label + ":", total);
+        }
+
+        // TODO 2: perbaiki angka agar output pertama menjadi 15.
+        hitungTotal("angka A", 1, 2, 3, 4, 5);
+        // TODO 3: perbaiki angka agar output kedua menjadi 21.
+        hitungTotal("angka B", 6, 7, 8);
+
+        // TODO 4: hilangkan jebakan agar jumlah pemanggilan tetap 2.
+
+        console.log("Jumlah pemanggilan:", jumlahPanggilan);
+    </script>
+</body>
+</html>

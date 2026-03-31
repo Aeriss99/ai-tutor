@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 35 - Function</title>
+</head>
+<body>
+    <h1>Function: Dasar Function</h1>
+    <p><code>function</code> adalah blok kode yang bisa dipanggil berulang.</p>
+    <p>Tujuannya supaya kode lebih rapi dan tidak nulis ulang hal yang sama.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 36      -> pindah ke materi berikutnya
+cek 35         -> minta saya cek jawaban materi 35 (kirim kodenya)
+hint 35        -> petunjuk kecil untuk materi 35
+clue 35-TODO   -> petunjuk untuk TODO tertentu
+benarkan 35    -> minta versi perbaikan kode materi 35
+status 35      -> cek status lulus/belum
+ulang 35       -> saya jelaskan ulang materi 35
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Halo dari function!
+        // 2) Halo dari function!
+        // 3) Total panggil: 2
+
+        let totalPanggil = 0;
+
+        // TODO 1: perbaiki isi pesan agar sesuai target.
+        function sapa() {
+            console.log("Halo dari function!");
+            totalPanggil++;
+        }
+
+        // TODO 2: panggil function sapa() dua kali.
+        sapa();
+        sapa();
+
+        // TODO 3: perbaiki total panggil agar tepat.
+        console.log("Total panggil:", totalPanggil);
+    </script>
+</body>
+</html>

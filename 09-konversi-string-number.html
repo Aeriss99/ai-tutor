@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 09 - Konversi String dan Number</title>
+</head>
+<body>
+    <h1>Dasar JavaScript: Konversi String dan Number</h1>
+    <p>Kadang data datang sebagai string, padahal kita butuh number untuk perhitungan.</p>
+    <p>Gunakan <code>Number()</code> untuk ubah string jadi number, dan <code>String()</code> untuk ubah number jadi string.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 10      -> pindah ke materi berikutnya
+cek 09         -> minta saya cek jawaban materi 09 (kirim kodenya)
+hint 09        -> petunjuk kecil untuk materi 09
+clue 09-TODO   -> petunjuk untuk TODO tertentu
+benarkan 09    -> minta versi perbaikan kode materi 09
+status 09      -> cek status lulus/belum
+ulang 09       -> saya jelaskan ulang materi 09
+    </pre>
+
+    <script>
+        // Tantangan: perbaiki kode supaya output sesuai target.
+        // Target output:
+        // 1) Total angka: 30
+        // 2) Tipe total: number
+        // 3) Umur (teks): 17
+        // 4) Tipe umurTeks: string
+
+        let angka1 = 10;
+        let angka2 = 20;
+
+        // TODO 1: ubah jadi penjumlahan number (hasil 30), bukan gabung string.
+        let total = angka1 + angka2;
+        console.log("Total angka:", total);
+
+        // TODO 2: tampilkan tipe data total (harus number).
+        console.log("Tipe total:", typeof total);
+
+        let umur = "17";
+        // TODO 3: ubah umur menjadi string dan simpan ke umurTeks.
+        let umurTeks = umur;
+        console.log("Umur (teks):", umurTeks);
+
+        // TODO 4: tampilkan tipe data umurTeks (harus string).
+        console.log("Tipe umurTeks:", typeof umurTeks);
+    </script>
+</body>
+</html>

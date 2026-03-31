@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 19 - Optional Chaining</title>
+</head>
+<body>
+    <h1>Operator & Logika: Optional Chaining</h1>
+    <p>Optional chaining (<code>?.</code>) dipakai untuk akses properti bertingkat dengan aman.</p>
+    <p>Kalau salah satu level <code>null</code> atau <code>undefined</code>, hasilnya <code>undefined</code> tanpa error.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 20      -> pindah ke materi berikutnya
+cek 19         -> minta saya cek jawaban materi 19 (kirim kodenya)
+hint 19        -> petunjuk kecil untuk materi 19
+clue 19-TODO   -> petunjuk untuk TODO tertentu
+benarkan 19    -> minta versi perbaikan kode materi 19
+status 19      -> cek status lulus/belum
+ulang 19       -> saya jelaskan ulang materi 19
+    </pre>
+
+    <script>
+        // Tantangan: perbaiki kode supaya output sesuai target.
+        // Target output:
+        // 1) Kota utama: Jakarta
+        // 2) Kode pos utama: 10110
+        // 3) Kota cadangan: Tidak ada data
+        // 4) Nama manager: Tidak ada manager
+
+        let userUtama = {
+            profil: {
+                alamat: {
+                    kota: "Jakarta",
+                    kodePos: 10110
+                }
+            }
+        };
+
+        let userCadangan = {
+            profil: null
+        };
+
+        let kantor = {
+            divisi: {
+                teknis: {}
+            }
+        };
+
+        // TODO 1: perbaiki akses kota utama dengan jalur properti yang benar.
+        console.log("Kota utama:", userUtama?.profil?.alamat?.kota);
+
+        // TODO 2: perbaiki akses kode pos utama (gunakan optional chaining).
+        console.log("Kode pos utama:", userUtama?.profil?.alamat?.kodePos);
+
+        // TODO 3: hasil akhir harus "Tidak ada data".
+        console.log("Kota cadangan:", userCadangan?.profil?.alamat?.kota ?? "Tidak ada data");
+
+        // TODO 4: hasil akhir harus "Tidak ada manager".
+        console.log("Nama manager:", kantor?.divisi?.teknis?.manager?.nama ?? "Tidak ada manager");
+    </script>
+</body>
+</html>

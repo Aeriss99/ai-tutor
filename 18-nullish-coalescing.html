@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 18 - Nullish Coalescing Operator</title>
+</head>
+<body>
+    <h1>Operator & Logika: Nullish Coalescing Operator</h1>
+    <p>Operator <code>??</code> dipakai untuk nilai default jika data bernilai <code>null</code> atau <code>undefined</code>.</p>
+    <p>Format: <code>nilai ?? nilaiDefault</code>.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 19      -> pindah ke materi berikutnya
+cek 18         -> minta saya cek jawaban materi 18 (kirim kodenya)
+hint 18        -> petunjuk kecil untuk materi 18
+clue 18-TODO   -> petunjuk untuk TODO tertentu
+benarkan 18    -> minta versi perbaikan kode materi 18
+status 18      -> cek status lulus/belum
+ulang 18       -> saya jelaskan ulang materi 18
+    </pre>
+
+    <script>
+        // Tantangan: perbaiki kode supaya output sesuai target.
+        // Target output:
+        // 1) Nama user: Guest
+        // 2) Kota user: Jakarta
+        // 3) Poin user: 0
+        // 4) Umur user: 18
+
+        let namaUser = null;
+        let kotaUser = "Jakarta";
+        let poinUser = 0;
+        let umurUser;
+
+        // TODO 1: gunakan ?? agar null diganti "Guest".
+        console.log("Nama user:", namaUser ?? "Guest");
+
+        // TODO 2: gunakan ?? untuk kota (hasil tetap "Jakarta").
+        console.log("Kota user:", kotaUser ?? "Bandung");
+
+        // TODO 3: gunakan ?? agar nilai 0 tetap dianggap valid (hasil 0).
+        console.log("Poin user:", poinUser ?? 100);
+
+        // TODO 4: gunakan ?? agar undefined diganti 18.
+        console.log("Umur user:", umurUser ?? 18);
+    </script>
+</body>
+</html>

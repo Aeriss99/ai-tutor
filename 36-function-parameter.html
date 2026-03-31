@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 36 - Function Parameter</title>
+</head>
+<body>
+    <h1>Function Parameter</h1>
+    <p>Parameter adalah "input" untuk function.</p>
+    <p>Dengan parameter, satu function bisa dipakai untuk data berbeda tanpa bikin function baru.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 37      -> pindah ke materi berikutnya
+cek 36         -> minta saya cek jawaban materi 36
+hint 36        -> petunjuk kecil untuk materi 36
+clue 36-TODO   -> petunjuk untuk TODO tertentu
+benarkan 36    -> minta versi perbaikan kode materi 36
+status 36      -> cek status lulus/belum
+ulang 36       -> saya jelaskan ulang materi 36
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Halo, Budi!
+        // 2) Halo, Rina!
+        // 3) Total disapa: 2
+
+        let totalDisapa = 0;
+
+        // TODO 1: tambahkan parameter agar function bisa menerima nama.
+        function sapa(nama) {
+            // TODO 2: tampilkan nama dari parameter ke dalam output.
+            console.log("Halo, " + nama + "!");
+            totalDisapa++;
+        }
+
+        // TODO 3: kirim argumen "Budi" saat pemanggilan pertama.
+        sapa("Budi");
+        // TODO 4: panggil lagi dengan argumen "Rina".
+        sapa("Rina");
+
+
+        // TODO 5: perbaiki total agar sesuai jumlah panggilan function.
+        console.log("Total disapa:", totalDisapa);
+    </script>
+</body>
+</html>

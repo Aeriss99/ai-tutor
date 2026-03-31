@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 46 - Function Generator</title>
+</head>
+<body>
+    <h1>Function Generator</h1>
+    <p>Function generator adalah function khusus yang bisa mengembalikan banyak nilai bertahap.</p>
+    <p>Ditulis dengan <code>function*</code> dan memakai <code>yield</code>.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 47      -> pindah ke materi berikutnya
+cek 46         -> minta saya cek jawaban materi 46
+hint 46        -> petunjuk kecil untuk materi 46
+clue 46-TODO   -> petunjuk untuk TODO tertentu
+benarkan 46    -> minta versi perbaikan kode materi 46
+status 46      -> cek status lulus/belum
+ulang 46       -> saya jelaskan ulang materi 46
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Materi 1: HTML
+        // 2) Materi 2: CSS
+        // 3) Total diambil: 2
+
+        let totalDiambil = 0;
+
+        function* daftarMateri() {
+            // TODO 1: perbaiki agar nilai pertama tidak menghentikan generator.
+            yield "HTML";
+            yield "CSS";
+        }
+
+        const generatorMateri = daftarMateri();
+
+        // TODO 2: ambil nilai pertama dengan benar.
+        const materi1 = generatorMateri.next().value;
+        totalDiambil++;
+
+        // TODO 3: ambil nilai kedua dengan benar.
+        const materi2 = generatorMateri.next().value;
+        totalDiambil++;
+
+        // TODO 4: hilangkan jebakan agar total tetap 2.
+
+        console.log("Materi 1:", materi1);
+        console.log("Materi 2:", materi2);
+        console.log("Total diambil:", totalDiambil);
+    </script>
+</body>
+</html>

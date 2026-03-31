@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 50 - Kata Kunci this</title>
+</head>
+<body>
+    <h1>Kata Kunci this</h1>
+    <p><code>this</code> menunjuk ke object pemilik method saat method dipanggil lewat object.</p>
+    <p>Kalau salah pakai <code>this</code>, data object bisa terbaca <code>undefined</code>.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 51      -> pindah ke materi berikutnya
+cek 50         -> minta saya cek jawaban materi 50
+hint 50        -> petunjuk kecil untuk materi 50
+clue 50-TODO   -> petunjuk untuk TODO tertentu
+benarkan 50    -> minta versi perbaikan kode materi 50
+status 50      -> cek status lulus/belum
+ulang 50       -> saya jelaskan ulang materi 50
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Nama: Budi
+        // 2) Umur: 20
+        // 3) Halo, saya Budi
+        // 4) Total method call: 2
+
+        let totalMethodCall = 0;
+
+        const user = {
+            nama: "Budi",
+            umur: 20,
+
+            // TODO 1: perbaiki akses properti nama dengan this yang tepat.
+            tampilInfo: function() {
+                totalMethodCall++;
+                console.log("Nama:", this.nama);
+                // TODO 2: perbaiki akses properti umur dengan this yang tepat.
+                console.log("Umur:", this.umur);
+            },
+
+            // TODO 3: perbaiki output salam agar pakai nama dari object ini.
+            sapa: function() {
+                totalMethodCall++;
+                console.log("Halo, saya " + this.nama);
+            }
+        };
+
+        user.tampilInfo();
+        user.sapa();
+
+        // TODO 4: hilangkan jebakan agar total method call tetap 2.
+
+        console.log("Total method call:", totalMethodCall);
+    </script>
+</body>
+</html>

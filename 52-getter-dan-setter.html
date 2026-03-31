@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 52 - Getter dan Setter</title>
+</head>
+<body>
+<h1>Getter dan Setter</h1>
+<p><code>getter</code> dipakai untuk membaca data seperti properti biasa.</p>
+<p><code>setter</code> dipakai untuk mengubah data sambil menerapkan aturan (validasi).</p>
+<hr>
+<h2>Shortcut Command (Kirim ke chat)</h2>
+<pre>
+lanjut 53      -> pindah ke materi berikutnya
+cek 52         -> minta saya cek jawaban materi 52
+hint 52        -> petunjuk kecil untuk materi 52
+clue 52-TODO   -> petunjuk untuk TODO tertentu
+benarkan 52    -> minta versi perbaikan kode materi 52
+status 52      -> cek status lulus/belum
+ulang 52       -> saya jelaskan ulang materi 52
+    </pre>
+
+<script>
+    // Tantangan level standar.
+    // Target output:
+    // 1) Nama: Budi Santoso
+    // 2) Umur sekarang: 21
+    // 3) Umur tidak valid
+    // 4) Umur akhir: 21
+
+    let pesanError = "";
+
+    const user = {
+        firstName: "Budi",
+        lastName: "Santoso",
+        _umur: 20,
+
+        get namaLengkap() {
+            // TODO 1: perbaiki agar ada spasi di antara nama depan dan belakang.
+            return this.firstName + " " + this.lastName;
+        },
+
+        set umur(value) {
+            // TODO 2: perbaiki validasi agar hanya number dan > 0 yang diterima.
+            if (typeof value !== "number" || value <= 0) {
+                pesanError = "Umur tidak valid";
+                return;
+            }
+
+            // TODO 3: perbaiki agar _umur ter-update dan pesanError di-reset saat valid.
+            this._umur = value;
+            pesanError = "";
+        },
+
+        get umur() {
+            // TODO 4: perbaiki agar nilai umur yang dibaca sesuai _umur asli.
+            return this._umur;
+        }
+    };
+
+    // TODO 5: output harus "Nama: Budi Santoso".
+    console.log("Nama:", user.namaLengkap);
+
+    user.umur = 21;
+
+    // TODO 6: output harus "Umur sekarang: 21".
+    console.log("Umur sekarang:", user.umur);
+
+    user.umur = -3;
+
+    // TODO 7: tampilkan pesan error hanya jika berisi.
+    if (pesanError.length > 0) {
+        console.log(pesanError);
+    }
+
+    // TODO 8: output harus "Umur akhir: 21".
+    console.log("Umur akhir:", user.umur);
+</script>
+</body>
+</html>

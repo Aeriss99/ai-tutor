@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 26 - Switch Expression</title>
+</head>
+<body>
+    <h1>Struktur Kendali: Switch Expression</h1>
+    <p><code>switch</code> dipakai saat kita punya banyak kondisi berdasarkan satu nilai.</p>
+    <p>Setiap kondisi pakai <code>case</code>, dan biasanya ditutup dengan <code>break</code>.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 27      -> pindah ke materi berikutnya
+cek 26         -> minta saya cek jawaban materi 26 (kirim kodenya)
+hint 26        -> petunjuk kecil untuk materi 26
+clue 26-TODO   -> petunjuk untuk TODO tertentu
+benarkan 26    -> minta versi perbaikan kode materi 26
+status 26      -> cek status lulus/belum
+ulang 26       -> saya jelaskan ulang materi 26
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Nilai A: Sangat Baik
+        // 2) Nilai C: Cukup
+        // 3) Nilai X: Tidak Valid
+
+        let grade1 = "A";
+        let grade2 = "C";
+        let grade3 = "X";
+
+        // TODO 1: perbaiki case agar output untuk grade1 adalah "Sangat Baik".
+        switch (grade1) {
+            case "A":
+                console.log("Nilai A: Sangat Baik");
+                break;
+            default:
+                console.log("Nilai A: Tidak Valid");
+        }
+
+        // TODO 2: perbaiki case agar output untuk grade2 adalah "Cukup".
+        switch (grade2) {
+            case "C":
+                console.log("Nilai C: Cukup");
+                break;
+            default:
+                console.log("Nilai C: Tidak Valid");
+        }
+
+        // TODO 3: perbaiki default agar output untuk grade3 adalah "Tidak Valid".
+        switch (grade3) {
+            case "B":
+                console.log("Nilai X: Sangat Baik");
+                break;
+            default:
+                console.log("Tidak Valid");
+        }
+    </script>
+</body>
+</html>

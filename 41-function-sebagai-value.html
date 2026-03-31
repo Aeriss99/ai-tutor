@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 41 - Function Sebagai Value</title>
+</head>
+<body>
+    <h1>Function Sebagai Value</h1>
+    <p>Di JavaScript, function bisa disimpan ke variabel seperti data biasa.</p>
+    <p>Artinya function bisa dipindah, dipanggil lewat variabel lain, dan dikirim ke function lain.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 42      -> pindah ke materi berikutnya
+cek 41         -> minta saya cek jawaban materi 41
+hint 41        -> petunjuk kecil untuk materi 41
+clue 41-TODO   -> petunjuk untuk TODO tertentu
+benarkan 41    -> minta versi perbaikan kode materi 41
+status 41      -> cek status lulus/belum
+ulang 41       -> saya jelaskan ulang materi 41
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Halo, Budi!
+        // 2) Halo, Rina!
+        // 3) Total eksekusi: 2
+
+        let totalEksekusi = 0;
+
+        function sapa(nama) {
+            totalEksekusi++;
+            console.log("Halo, " + nama + "!");
+        }
+
+        // TODO 1: simpan function sapa ke variabel TANPA mengeksekusi function.
+        let aksiSapa = sapa;
+
+        // TODO 2: panggil lewat variabel agar output pertama "Halo, Budi!".
+        aksiSapa("Budi");
+
+        // TODO 3: panggil lewat variabel lagi agar output kedua "Halo, Rina!".
+        aksiSapa("Rina");
+
+        // TODO 4: hilangkan jebakan agar total tetap 2.
+
+        console.log("Total eksekusi:", totalEksekusi);
+    </script>
+</body>
+</html>

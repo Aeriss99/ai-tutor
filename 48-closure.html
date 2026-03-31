@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 48 - Closure</title>
+</head>
+<body>
+<h1>Closure</h1>
+<p>Closure adalah kemampuan function dalam untuk mengingat variabel dari function luar.</p>
+<p>Biasanya dipakai untuk membuat data private seperti counter.</p>
+<hr>
+<h2>Shortcut Command (Kirim ke chat)</h2>
+<pre>
+lanjut 49      -> pindah ke materi berikutnya
+cek 48         -> minta saya cek jawaban materi 48
+hint 48        -> petunjuk kecil untuk materi 48
+clue 48-TODO   -> petunjuk untuk TODO tertentu
+benarkan 48    -> minta versi perbaikan kode materi 48
+status 48      -> cek status lulus/belum
+ulang 48       -> saya jelaskan ulang materi 48
+    </pre>
+
+<script>
+    // Tantangan level standar.
+    // Target output:
+    // 1) Counter A: 1
+    // 2) Counter A: 2
+    // 3) Counter B: 1
+    // 4) Total panggil closure: 3
+
+    let totalPanggil = 0;
+
+    function buatCounter(label) {
+        // TODO 1: pindahkan variabel nilai agar tiap counter punya data sendiri.
+        let nilai = 0;
+        return function () {
+            nilai++;
+            // TODO 2: pastikan counter naik 1 setiap dipanggil.
+            totalPanggil++
+            console.log("Counter " + label + ":", nilai);
+
+            return nilai;
+
+        };
+    }
+
+    const counterA = buatCounter("A");
+    const counterB = buatCounter("B");
+
+    // TODO 3: pastikan urutan panggilan menghasilkan target output.
+    counterA();
+    counterA();
+    counterB();
+
+    // TODO 4: hilangkan jebakan agar total tetap 3.
+
+    console.log("Total panggil closure:",totalPanggil);
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 37 - Function Return Value</title>
+</head>
+<body>
+    <h1>Function Return Value</h1>
+    <p><code>return</code> dipakai untuk mengirim hasil dari function ke luar function.</p>
+    <p>Tanpa <code>return</code>, nilai hasil function biasanya jadi <code>undefined</code>.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 38      -> pindah ke materi berikutnya
+cek 37         -> minta saya cek jawaban materi 37
+hint 37        -> petunjuk kecil untuk materi 37
+clue 37-TODO   -> petunjuk untuk TODO tertentu
+benarkan 37    -> minta versi perbaikan kode materi 37
+status 37      -> cek status lulus/belum
+ulang 37       -> saya jelaskan ulang materi 37
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Hasil 5 + 7 = 12
+        // 2) Hasil 10 + 3 = 13
+        // 3) Total perhitungan: 2
+
+        let totalHitung = 0;
+
+        // TODO 1: pastikan function punya 2 parameter.
+        function tambah(angka1, angka2) {
+            const hasil = angka1 + angka2;
+            totalHitung++;
+            // TODO 2: kembalikan nilai hasil ke pemanggil function.
+
+            return hasil;
+        }
+
+        // TODO 3: lengkapi argumen agar hasil1 bernilai 12.
+        const hasil1 = tambah(10,2);
+        // TODO 4: lengkapi argumen agar hasil2 bernilai 13.
+        const hasil2 = tambah(10,3);
+
+        // TODO 5: hilangkan jebakan supaya total tetap sesuai.
+
+        console.log("Hasil 5 + 7 =", hasil1);
+        console.log("Hasil 10 + 3 =", hasil2);
+        console.log("Total perhitungan:", totalHitung);
+    </script>
+</body>
+</html>

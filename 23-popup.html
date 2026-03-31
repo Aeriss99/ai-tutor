@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 23 - Popup</title>
+</head>
+<body>
+    <h1>Struktur Kendali: Popup (Alert, Prompt, Confirm)</h1>
+    <p>Popup dipakai untuk interaksi langsung dengan user di browser.</p>
+    <p><code>alert()</code> menampilkan pesan, <code>prompt()</code> meminta input, <code>confirm()</code> meminta pilihan OK/Cancel.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 24      -> pindah ke materi berikutnya
+cek 23         -> minta saya cek jawaban materi 23 (kirim kodenya)
+hint 23        -> petunjuk kecil untuk materi 23
+clue 23-TODO   -> petunjuk untuk TODO tertentu
+benarkan 23    -> minta versi perbaikan kode materi 23
+status 23      -> cek status lulus/belum
+ulang 23       -> saya jelaskan ulang materi 23
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target:
+        // 1) Muncul alert: "Belajar popup dimulai!"
+        // 2) Prompt nama user
+        // 3) Console menampilkan: "Halo, <nama>"
+        // 4) Confirm tampil, lalu console: "Lanjut belajar: Ya/Tidak"
+
+        // TODO 1: ubah isi alert sesuai target.
+        alert("Belajar popup dimulai!");
+
+        // TODO 2: minta input nama dengan prompt.
+        let nama = prompt("Lingga");
+
+        // TODO 3: tampilkan sapaan pakai nama dari prompt.
+        console.log("Halo, " + nama);
+
+        // TODO 4: simpan hasil confirm ke variabel lanjutBelajar, lalu cetak Ya/Tidak.
+        let lanjutBelajar =  confirm("Mau lanjut belajar?");
+        console.log("Lanjut belajar:", lanjutBelajar ? "Ya" : "Tidak");
+    </script>
+</body>
+</html>

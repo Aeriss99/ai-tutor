@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Materi 25 - Null</title>
+</head>
+<body>
+    <h1>Struktur Kendali: Null</h1>
+    <p><code>null</code> berarti nilai sengaja dikosongkan (kosong yang disengaja).</p>
+    <p>Berbeda dengan <code>undefined</code> yang biasanya berarti belum diberi nilai.</p>
+    <hr>
+    <h2>Shortcut Command (Kirim ke chat)</h2>
+    <pre>
+lanjut 26      -> pindah ke materi berikutnya
+cek 25         -> minta saya cek jawaban materi 25 (kirim kodenya)
+hint 25        -> petunjuk kecil untuk materi 25
+clue 25-TODO   -> petunjuk untuk TODO tertentu
+benarkan 25    -> minta versi perbaikan kode materi 25
+status 25      -> cek status lulus/belum
+ulang 25       -> saya jelaskan ulang materi 25
+    </pre>
+
+    <script>
+        // Tantangan level standar.
+        // Target output:
+        // 1) Isi dataUser: null
+        // 2) Status dataUser: Data kosong
+        // 3) Isi dataBaru: Lingga
+
+        // TODO 1: ubah nilai dataUser menjadi null.
+        let dataUser = null;
+        console.log("Isi dataUser:", dataUser);
+
+        // TODO 2: perbaiki kondisi agar null menghasilkan "Data kosong".
+        if (dataUser === null) {
+            console.log("Status dataUser: Data kosong");
+        } else {
+            console.log("Status dataUser: Ada data");
+        }
+
+        // TODO 3: isi dataBaru dengan teks "Lingga", lalu tampilkan.
+        let dataBaru = "Lingga";
+        console.log("Isi dataBaru:", dataBaru);
+    </script>
+</body>
+</html>
